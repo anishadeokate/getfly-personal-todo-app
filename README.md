@@ -1,6 +1,6 @@
 # Personal To-Do App
 
-A full-stack, multi-user personal task management application built for the GetFly Technologies React.js internship assignment.
+A full-stack personal to-do app built with React, Node.js, Express, and MongoDB for the GetFly Technologies React.js internship assignment.
 
 ## Features
 
